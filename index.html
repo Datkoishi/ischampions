@@ -1036,301 +1036,6 @@
                 font-size: 1.8rem;
             }
         }
-      /* CSS Responsive cho Countdown Timer */
-.countdown {
-    background-color: var(--primary);
-    color: white;
-    padding: 30px 0;
-    position: relative;
-}
-
-.countdown::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
-    opacity: 0.1;
-}
-
-.countdown-container {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-}
-
-.countdown-item {
-    text-align: center;
-    min-width: 80px;
-}
-
-.countdown-number {
-    font-size: 2.5rem;
-    font-weight: 700;
-    line-height: 1;
-    margin-bottom: 5px;
-}
-
-.countdown-label {
-    font-size: 0.9rem;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-/* Responsive cho màn hình trung bình */
-@media (max-width: 992px) {
-    .countdown-number {
-        font-size: 2rem;
-    }
-}
-
-/* Responsive cho màn hình nhỏ (tablet) */
-@media (max-width: 768px) {
-    .countdown-container {
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-    
-    .countdown-item {
-        min-width: 70px;
-    }
-    
-    .countdown-number {
-        font-size: 1.8rem;
-    }
-}
-
-/* Responsive cho màn hình rất nhỏ (mobile) */
-@media (max-width: 576px) {
-    .countdown {
-        padding: 20px 0;
-    }
-    
-    .countdown-container {
-        gap: 10px;
-    }
-    
-    .countdown-item {
-        min-width: 60px;
-        padding: 5px;
-    }
-    
-    .countdown-number {
-        font-size: 1.5rem;
-    }
-    
-    .countdown-label {
-        font-size: 0.8rem;
-    }
-}
-      /* CSS Responsive tổng thể cho điện thoại */
-@media (max-width: 576px) {
-    /* Điều chỉnh font size chung */
-    body {
-        font-size: 14px;
-    }
-    
-    /* Điều chỉnh padding cho các section */
-    .section {
-        padding: 40px 0;
-    }
-    
-    /* Điều chỉnh tiêu đề */
-    .section-title h2 {
-        font-size: 1.8rem;
-    }
-    
-    /* Điều chỉnh hero section */
-    .hero {
-        padding: 60px 0;
-    }
-    
-    .hero h1 {
-        font-size: 1.8rem;
-    }
-    
-    .hero p {
-        font-size: 1rem;
-    }
-    
-    .hero .btn {
-        padding: 10px 20px;
-        font-size: 0.9rem;
-    }
-    
-    /* Điều chỉnh navbar */
-    .navbar-brand img {
-        height: 40px;
-    }
-    
-    .navbar-brand span {
-        font-size: 1.2rem;
-    }
-    
-    /* Điều chỉnh các card */
-    .group-card, .news-card, .day-card {
-        margin-bottom: 20px;
-    }
-    
-    /* Điều chỉnh lịch thi đấu */
-    .match-item {
-        padding: 15px;
-        flex-direction: column;
-        align-items: flex-start;
-    }
-    
-    .match-details {
-        margin-top: 10px;
-        width: 100%;
-    }
-    
-    .match-teams {
-        font-size: 0.95rem;
-    }
-    
-    /* Điều chỉnh footer */
-    footer {
-        padding: 40px 0 0;
-    }
-    
-    .footer-heading {
-        font-size: 1.1rem;
-        margin-bottom: 15px;
-    }
-}
-
-/* Thêm media query cho điện thoại nhỏ */
-@media (max-width: 375px) {
-    .hero h1 {
-        font-size: 1.6rem;
-    }
-    
-    .section-title h2 {
-        font-size: 1.6rem;
-    }
-    
-    .navbar-brand span {
-        font-size: 1.1rem;
-    }
-    
-    .match-teams {
-        font-size: 0.9rem;
-    }
-}/* CSS Responsive tổng thể cho điện thoại */
-@media (max-width: 576px) {
-    /* Điều chỉnh font size chung */
-    body {
-        font-size: 14px;
-    }
-    
-    /* Điều chỉnh padding cho các section */
-    .section {
-        padding: 40px 0;
-    }
-    
-    /* Điều chỉnh tiêu đề */
-    .section-title h2 {
-        font-size: 1.8rem;
-    }
-    
-    /* Điều chỉnh hero section */
-    .hero {
-        padding: 60px 0;
-    }
-    
-    .hero h1 {
-        font-size: 1.8rem;
-    }
-    
-    .hero p {
-        font-size: 1rem;
-    }
-    
-    .hero .btn {
-        padding: 10px 20px;
-        font-size: 0.9rem;
-    }
-    
-    /* Điều chỉnh navbar */
-    .navbar-brand img {
-        height: 40px;
-    }
-    
-    .navbar-brand span {
-        font-size: 1.2rem;
-    }
-    
-    /* Điều chỉnh các card */
-    .group-card, .news-card, .day-card {
-        margin-bottom: 20px;
-    }
-    
-    /* Điều chỉnh lịch thi đấu */
-    .match-item {
-        padding: 15px;
-        flex-direction: column;
-        align-items: flex-start;
-    }
-    
-    .match-details {
-        margin-top: 10px;
-        width: 100%;
-    }
-    
-    .match-teams {
-        font-size: 0.95rem;
-    }
-    
-    /* Điều chỉnh footer */
-    footer {
-        padding: 40px 0 0;
-    }
-    
-    .footer-heading {
-        font-size: 1.1rem;
-        margin-bottom: 15px;
-    }
-}
-
-/* Thêm media query cho điện thoại nhỏ */
-@media (max-width: 375px) {
-    .hero h1 {
-        font-size: 1.6rem;
-    }
-    
-    .section-title h2 {
-        font-size: 1.6rem;
-    }
-    
-    .navbar-brand span {
-        font-size: 1.1rem;
-    }
-    
-    .match-teams {
-        font-size: 0.9rem;
-    }
-}
-
-/* Responsive cho màn hình cực nhỏ */
-@media (max-width: 375px) {
-    .countdown-container {
-        gap: 5px;
-    }
-    
-    .countdown-item {
-        min-width: 50px;
-    }
-    
-    .countdown-number {
-        font-size: 1.2rem;
-    }
-    
-    .countdown-label {
-        font-size: 0.7rem;
-    }
-}
     </style>
 </head>
 <body>
@@ -1850,6 +1555,13 @@
 
            <!-- Vòng bảng -->
 <div class="schedule-content active" id="group-stage">
+    <h3 class="text-center mb-4">VÒNG BẢNG</h3>
+    
+    <!-- VÒNG 1 -->
+    <div class="round-title">
+        <h4 class="text-center mb-3">VÒNG 1</h4>
+    </div>
+    
     <!-- Ngày 12/3 -->
     <div class="day-card">
         <div class="day-header">
@@ -1865,83 +1577,83 @@
                         K29 BUSINESS ADMINISTRATION PSU
                         <span class="vs">vs</span>
                         <div class="team-logo-small">KT</div>
-                        Kim Thạch FC
+                        KIM THACH FC
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        20:30 - 21:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5a
+                        Sân A
                     </div>
                 </div>
             </div>
             <div class="match-item">
                 <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng A</div>
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng D</div>
                     <div class="match-teams">
-                        <div class="team-logo-small">UU</div>
-                        Unique United
+                        <div class="team-logo-small">GW</div>
+                        GOLDEN WINGS
                         <span class="vs">vs</span>
-                        <div class="team-logo-small">T3</div>
-                        TPM3
+                        <div class="team-logo-small">WF</div>
+                        WALL FC
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        20:30 - 21:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
+                        Sân B
                     </div>
                 </div>
             </div>
             <div class="match-item">
                 <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng B</div>
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng C</div>
                     <div class="match-teams">
-                        <div class="team-logo-small">TT1</div>
-                        K29CMU-TTT1
+                        <div class="team-logo-small">TG</div>
+                        THÁNH GIÓNG
                         <span class="vs">vs</span>
-                        <div class="team-logo-small">SB</div>
-                        SBTC
+                        <div class="team-logo-small">TP6</div>
+                        K29-CMUTPM6
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        20:30 - 21:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5c
+                        Sân C
                     </div>
                 </div>
             </div>
             <div class="match-item">
                 <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng B</div>
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng F</div>
                     <div class="match-teams">
-                        <div class="team-logo-small">K30</div>
-                        K30 Tpm3-Cmu
+                        <div class="team-logo-small">K28</div>
+                        K28CMU-TAM
                         <span class="vs">vs</span>
-                        <div class="team-logo-small">QNH</div>
-                        K29 PSU QNH
+                        <div class="team-logo-small">IT</div>
+                        ITIS
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        20:30 - 21:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5d
+                        Sân D
                     </div>
                 </div>
             </div>
@@ -1957,48 +1669,146 @@
         <div class="matches-container">
             <div class="match-item">
                 <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng B</div>
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng G</div>
                     <div class="match-teams">
-                        <div class="team-logo-small">TT1</div>
-                        K29CMU-TTT1
+                        <div class="team-logo-small">TT2</div>
+                        K29-CMUTT2
                         <span class="vs">vs</span>
-                        <div class="team-logo-small">K30</div>
-                        K30 Tpm3-Cmu
+                        <div class="team-logo-small">TAM</div>
+                        TAM
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        18:30 - 19:30
+                        18h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
+                        Sân B
                     </div>
                 </div>
             </div>
             <div class="match-item">
                 <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng C</div>
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng A</div>
                     <div class="match-teams">
-                        <div class="team-logo-small">TG</div>
-                        Thánh Gióng
+                        <div class="team-logo-small">UU</div>
+                        UNIQUE UNITED
                         <span class="vs">vs</span>
-                        <div class="team-logo-small">TP6</div>
-                        K29-CMUTPM6
+                        <div class="team-logo-small">T3</div>
+                        TPM3
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        18:30 - 19:30
+                        18h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5d
+                        Sân D
                     </div>
                 </div>
             </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng F</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">TA</div>
+                        THE ALLIES
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">T10</div>
+                        CMU-TPM10
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        19h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân B
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng G</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">ST</div>
+                        FC SAO TRẺ
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">TT1</div>
+                        K30-TTT1
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        19h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân C
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng D</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">T67</div>
+                        CMU TPM 67
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">VS</div>
+                        VICTORY STARS
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        20h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân B
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng E</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">T17</div>
+                        K29CMU-TPM17
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">SF</div>
+                        SILVER FOX
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        20h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân C
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ngày 14/3 - Vòng 1 -->
+    <div class="day-card">
+        <div class="day-header">
+            <i class="far fa-calendar-alt"></i>
+            Ngày 14/3/2025 (Vòng 1)
+        </div>
+        <div class="matches-container">
             <div class="match-item">
                 <div class="match-info">
                     <div class="match-stage"><i class="fas fa-trophy"></i> Bảng C</div>
@@ -2013,109 +1823,11 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        18h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng C</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">TG</div>
-                        Thánh Gióng
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">QT2</div>
-                        K30-QTH2
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        19:30 - 20:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5c
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng D</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">GW</div>
-                        Golden wings
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">WF</div>
-                        WALL FC
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        20:30 - 21:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng D</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">T67</div>
-                        CMU TPM 67
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">VS</div>
-                        Victory Stars
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        20:30 - 21:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5c
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Ngày 14/3 -->
-    <div class="day-card">
-        <div class="day-header">
-            <i class="far fa-calendar-alt"></i>
-            Ngày 14/3/2025
-        </div>
-        <div class="matches-container">
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng D</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">GW</div>
-                        Golden wings
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">T67</div>
-                        CMU TPM 67
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        18:30 - 19:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5a
+                        Sân A
                     </div>
                 </div>
             </div>
@@ -2133,33 +1845,278 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        18:30 - 19:30
+                        18h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5d
+                        Sân D
                     </div>
                 </div>
             </div>
             <div class="match-item">
                 <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng E</div>
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng B</div>
                     <div class="match-teams">
-                        <div class="team-logo-small">T17</div>
-                        K29CMU-TPM17
+                        <div class="team-logo-small">K30</div>
+                        K30 TPM3-CMU
                         <span class="vs">vs</span>
-                        <div class="team-logo-small">SF</div>
-                        Silver Fox
+                        <div class="team-logo-small">QNH</div>
+                        K29 PSU QNH
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        19h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5a
+                        Sân A
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng B</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">TT1</div>
+                        K29CMU-TTT1
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">SB</div>
+                        SBTC
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        19h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân D
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- VÒNG 2 -->
+    <div class="round-title">
+        <h4 class="text-center mb-3 mt-5">VÒNG 2</h4>
+    </div>
+
+    <!-- Ngày 14/3 - Vòng 2 -->
+    <div class="day-card">
+        <div class="day-header">
+            <i class="far fa-calendar-alt"></i>
+            Ngày 14/3/2025 (Vòng 2)
+        </div>
+        <div class="matches-container">
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng A</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">K29</div>
+                        K29 BUSINESS ADMINISTRATION PSU
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">UU</div>
+                        UNIQUE UNITED
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        19h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân C
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng B</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">TT1</div>
+                        K29CMU-TTT1
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">K30</div>
+                        K30 TPM3-CMU
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        19h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân D
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng A</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">KT</div>
+                        KIM THACH FC
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">T3</div>
+                        TPM3
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        20h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân A
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng F</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">K28</div>
+                        K28CMU-TAM
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">TA</div>
+                        THE ALLIES
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        20h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân B
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng G</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">TT2</div>
+                        K29-CMUTT2
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">ST</div>
+                        FC SAO TRẺ
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        20h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân C
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng B</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">SB</div>
+                        SBTC
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">QNH</div>
+                        K29 PSU QNH
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        20h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân D
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ngày 15/3 - Vòng 2 -->
+    <div class="day-card">
+        <div class="day-header">
+            <i class="far fa-calendar-alt"></i>
+            Ngày 15/3/2025 (Vòng 2)
+        </div>
+        <div class="matches-container">
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng F</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">IT</div>
+                        ITIS
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">T10</div>
+                        CMU-TPM10
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        18h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân A
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng G</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">TAM</div>
+                        TAM
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">TT1</div>
+                        K30-TTT1
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        18h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân B
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng C</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">TG</div>
+                        THÁNH GIÓNG
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">QT2</div>
+                        K30-QTH2
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        18h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân D
                     </div>
                 </div>
             </div>
@@ -2177,241 +2134,136 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        19h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
+                        Sân A
                     </div>
                 </div>
             </div>
             <div class="match-item">
                 <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng F</div>
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng C</div>
                     <div class="match-teams">
-                        <div class="team-logo-small">K28</div>
-                        K28CMU-TAM
+                        <div class="team-logo-small">TP6</div>
+                        K29-CMUTPM6
                         <span class="vs">vs</span>
-                        <div class="team-logo-small">IT</div>
-                        ITIS
+                        <div class="team-logo-small">XDD</div>
+                        K30 CSU XDD
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        19h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5c
+                        Sân B
                     </div>
                 </div>
             </div>
             <div class="match-item">
                 <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng F</div>
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng D</div>
                     <div class="match-teams">
-                        <div class="team-logo-small">TA</div>
-                        The Allies
+                        <div class="team-logo-small">WF</div>
+                        WALL FC
                         <span class="vs">vs</span>
-                        <div class="team-logo-small">T10</div>
-                        CMU-TPM10
+                        <div class="team-logo-small">VS</div>
+                        VICTORY STARS
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        19h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5d
+                        Sân C
                     </div>
                 </div>
             </div>
             <div class="match-item">
                 <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng F</div>
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng E</div>
                     <div class="match-teams">
-                        <div class="team-logo-small">K28</div>
-                        K28CMU-TAM
+                        <div class="team-logo-small">FK</div>
+                        FINAL KICK FC
                         <span class="vs">vs</span>
-                        <div class="team-logo-small">TA</div>
-                        The Allies
+                        <div class="team-logo-small">SF</div>
+                        SILVER FOX
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        20:30 - 21:30
+                        19h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5a
+                        Sân D
                     </div>
                 </div>
             </div>
             <div class="match-item">
                 <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng G</div>
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng D</div>
                     <div class="match-teams">
-                        <div class="team-logo-small">TT2</div>
-                        K29-CMUTT2
+                        <div class="team-logo-small">GW</div>
+                        GOLDEN WINGS
                         <span class="vs">vs</span>
-                        <div class="team-logo-small">TAM</div>
-                        TAM
+                        <div class="team-logo-small">T67</div>
+                        CMU TPM 67
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        20:30 - 21:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng G</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">ST</div>
-                        FC Sao Trẻ
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">TT1</div>
-                        K30-TTT1
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        20:30 - 21:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5c
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng G</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">TT2</div>
-                        K29-CMUTT2
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">ST</div>
-                        FC Sao Trẻ
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        20:30 - 21:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5d
+                        Sân A
                     </div>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- Ngày 15/3 -->
+    <!-- VÒNG 3 -->
+    <div class="round-title">
+        <h4 class="text-center mb-3 mt-5">VÒNG 3</h4>
+    </div>
+
+    <!-- Ngày 15/3 - Vòng 3 -->
     <div class="day-card">
         <div class="day-header">
             <i class="far fa-calendar-alt"></i>
-            Ngày 15/3/2025
+            Ngày 15/3/2025 (Vòng 3)
         </div>
         <div class="matches-container">
             <div class="match-item">
                 <div class="match-info">
                     <div class="match-stage"><i class="fas fa-trophy"></i> Bảng A</div>
                     <div class="match-teams">
-                        <div class="team-logo-small">K29</div>
-                        K29 BUSINESS ADMINISTRATION PSU
+                        <div class="team-logo-small">KT</div>
+                        KIM THACH FC
                         <span class="vs">vs</span>
                         <div class="team-logo-small">UU</div>
-                        Unique United
+                        UNIQUE UNITED
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        18:30 - 19:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5a
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng A</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">K29</div>
-                        K29 BUSINESS ADMINISTRATION PSU
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">T3</div>
-                        TPM3
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        18:30 - 19:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng A</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">KT</div>
-                        Kim Thạch FC
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">UU</div>
-                        Unique United
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        18:30 - 19:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5d
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng A</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">KT</div>
-                        Kim Thạch FC
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">T3</div>
-                        TPM3
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        19:30 - 20:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5a
+                        Sân B
                     </div>
                 </div>
             </div>
@@ -2429,143 +2281,33 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
+                        Sân C
                     </div>
                 </div>
             </div>
             <div class="match-item">
                 <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng B</div>
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng F</div>
                     <div class="match-teams">
-                        <div class="team-logo-small">SB</div>
-                        SBTC
+                        <div class="team-logo-small">K28</div>
+                        K28CMU-TAM
                         <span class="vs">vs</span>
-                        <div class="team-logo-small">K30</div>
-                        K30 Tpm3-Cmu
+                        <div class="team-logo-small">T10</div>
+                        CMU-TPM10
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5c
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng B</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">SB</div>
-                        SBTC
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">QNH</div>
-                        K29 PSU QNH
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        19:30 - 20:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5d
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng C</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">TG</div>
-                        Thánh Gióng
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">XDD</div>
-                        K30 CSU XDD
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        20:30 - 21:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5a
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng C</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">TP6</div>
-                        K29-CMUTPM6
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">QT2</div>
-                        K30-QTH2
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        20:30 - 21:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng C</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">TP6</div>
-                        K29-CMUTPM6
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">XDD</div>
-                        K30 CSU XDD
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        20:30 - 21:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5c
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng D</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">GW</div>
-                        Golden wings
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">VS</div>
-                        Victory Stars
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        20:30 - 21:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5d
+                        Sân D
                     </div>
                 </div>
             </div>
@@ -2581,23 +2323,23 @@
         <div class="matches-container">
             <div class="match-item">
                 <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng D</div>
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng C</div>
                     <div class="match-teams">
-                        <div class="team-logo-small">WF</div>
-                        WALL FC
+                        <div class="team-logo-small">TG</div>
+                        THÁNH GIÓNG
                         <span class="vs">vs</span>
-                        <div class="team-logo-small">T67</div>
-                        CMU TPM 67
+                        <div class="team-logo-small">XDD</div>
+                        K30 CSU XDD
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        19h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5a
+                        Sân A
                     </div>
                 </div>
             </div>
@@ -2605,21 +2347,21 @@
                 <div class="match-info">
                     <div class="match-stage"><i class="fas fa-trophy"></i> Bảng D</div>
                     <div class="match-teams">
-                        <div class="team-logo-small">WF</div>
-                        WALL FC
+                        <div class="team-logo-small">GW</div>
+                        GOLDEN WINGS
                         <span class="vs">vs</span>
                         <div class="team-logo-small">VS</div>
-                        Victory Stars
+                        VICTORY STARS
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        19h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
+                        Sân B
                     </div>
                 </div>
             </div>
@@ -2631,137 +2373,17 @@
                         ADP
                         <span class="vs">vs</span>
                         <div class="team-logo-small">SF</div>
-                        Silver Fox
+                        SILVER FOX
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        19h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5c
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng E</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">FK</div>
-                        FINAL KICK FC
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">T17</div>
-                        K29CMU-TPM17
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        20:30 - 21:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5a
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng E</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">FK</div>
-                        FINAL KICK FC
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">SF</div>
-                        Silver Fox
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        20:30 - 21:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng F</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">K28</div>
-                        K28CMU-TAM
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">T10</div>
-                        CMU-TPM10
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        20:30 - 21:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5c
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng F</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">IT</div>
-                        ITIS
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">TA</div>
-                        The Allies
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        20:30 - 21:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5d
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Ngày 17/3 -->
-    <div class="day-card">
-        <div class="day-header">
-            <i class="far fa-calendar-alt"></i>
-            Ngày 17/3/2025
-        </div>
-        <div class="matches-container">
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng F</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">IT</div>
-                        ITIS
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">T10</div>
-                        CMU-TPM10
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        19:30 - 20:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5a
+                        Sân C
                     </div>
                 </div>
             </div>
@@ -2779,11 +2401,153 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
+                        Sân A
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng A</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">K29</div>
+                        K29 BUSINESS ADMINISTRATION PSU
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">T3</div>
+                        TPM3
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        20h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân B
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng B</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">SB</div>
+                        SBTC
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">K30</div>
+                        K30 TPM3-CMU
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        20h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân C
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng C</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">TP6</div>
+                        K29-CMUTPM6
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">QT2</div>
+                        K30-QTH2
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        20h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân D
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ngày 17/3 -->
+    <div class="day-card">
+        <div class="day-header">
+            <i class="far fa-calendar-alt"></i>
+            Ngày 17/3/2025
+        </div>
+        <div class="matches-container">
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng D</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">WF</div>
+                        WALL FC
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">T67</div>
+                        CMU TPM 67
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        19h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân A
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng E</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">FK</div>
+                        FINAL KICK FC
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">TA</div>
+                        THE ALLIES
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        19h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân B
+                    </div>
+                </div>
+            </div>
+            <div class="match-item">
+                <div class="match-info">
+                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng F</div>
+                    <div class="match-teams">
+                        <div class="team-logo-small">IT</div>
+                        ITIS
+                        <span class="vs">vs</span>
+                        <div class="team-logo-small">SF</div>
+                        SILVER FOX
+                    </div>
+                </div>
+                <div class="match-details">
+                    <div class="match-time">
+                        <i class="far fa-clock"></i>
+                        20h30
+                    </div>
+                    <div class="match-venue">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Sân A
                     </div>
                 </div>
             </div>
@@ -2795,39 +2559,17 @@
                         TAM
                         <span class="vs">vs</span>
                         <div class="team-logo-small">ST</div>
-                        FC Sao Trẻ
+                        FC SAO TRẺ
                     </div>
                 </div>
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5c
-                    </div>
-                </div>
-            </div>
-            <div class="match-item">
-                <div class="match-info">
-                    <div class="match-stage"><i class="fas fa-trophy"></i> Bảng G</div>
-                    <div class="match-teams">
-                        <div class="team-logo-small">TAM</div>
-                        TAM
-                        <span class="vs">vs</span>
-                        <div class="team-logo-small">TT1</div>
-                        K30-TTT1
-                    </div>
-                </div>
-                <div class="match-details">
-                    <div class="match-time">
-                        <i class="far fa-clock"></i>
-                        19:30 - 20:30
-                    </div>
-                    <div class="match-venue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Sân 5d
+                        Sân B
                     </div>
                 </div>
             </div>
@@ -2837,6 +2579,10 @@
 
 <!-- Vòng playoff -->
 <div class="schedule-content" id="playoff">
+    <h3 class="text-center mb-4">VÒNG LOẠI TRỰC TIẾP</h3>
+    <div class="round-title">
+        <h4 class="text-center mb-3">VÒNG PLAYOFF (8 đội)</h4>
+    </div>
     <div class="day-card">
         <div class="day-header">
             <i class="far fa-calendar-alt"></i>
@@ -2857,11 +2603,11 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        20:30 - 21:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5a
+                        Sân A
                     </div>
                 </div>
             </div>
@@ -2879,11 +2625,11 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        20:30 - 21:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
+                        Sân B
                     </div>
                 </div>
             </div>
@@ -2901,11 +2647,11 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        20:30 - 21:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5c
+                        Sân C
                     </div>
                 </div>
             </div>
@@ -2923,11 +2669,11 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        20:30 - 21:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5d
+                        Sân D
                     </div>
                 </div>
             </div>
@@ -2937,6 +2683,9 @@
 
 <!-- Tứ kết -->
 <div class="schedule-content" id="quarterfinals">
+    <div class="round-title">
+        <h4 class="text-center mb-3">TỨ KẾT (8 đội)</h4>
+    </div>
     <div class="day-card">
         <div class="day-header">
             <i class="far fa-calendar-alt"></i>
@@ -2957,11 +2706,11 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        19h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
+                        Sân B
                     </div>
                 </div>
             </div>
@@ -2979,11 +2728,11 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        19h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5c
+                        Sân C
                     </div>
                 </div>
             </div>
@@ -3001,11 +2750,11 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        20:30 - 21:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
+                        Sân B
                     </div>
                 </div>
             </div>
@@ -3023,11 +2772,11 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        20:30 - 21:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5c
+                        Sân C
                     </div>
                 </div>
             </div>
@@ -3037,6 +2786,9 @@
 
 <!-- Bán kết -->
 <div class="schedule-content" id="semifinals">
+    <div class="round-title">
+        <h4 class="text-center mb-3">BÁN KẾT (4 đội)</h4>
+    </div>
     <div class="day-card">
         <div class="day-header">
             <i class="far fa-calendar-alt"></i>
@@ -3057,11 +2809,11 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        19h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5b
+                        Sân B
                     </div>
                 </div>
             </div>
@@ -3079,11 +2831,11 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        19h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5c
+                        Sân C
                     </div>
                 </div>
             </div>
@@ -3093,6 +2845,9 @@
 
 <!-- Chung kết -->
 <div class="schedule-content" id="finals">
+    <div class="round-title">
+        <h4 class="text-center mb-3">TRANH HẠNG 3/4 (2 đội)</h4>
+    </div>
     <div class="day-card">
         <div class="day-header">
             <i class="far fa-calendar-alt"></i>
@@ -3113,14 +2868,26 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        19:30 - 20:30
+                        19h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5a
+                        Sân A
                     </div>
                 </div>
             </div>
+        </div>
+    </div>
+    
+    <div class="round-title">
+        <h4 class="text-center mb-3 mt-4">CHUNG KẾT (2 đội)</h4>
+    </div>
+    <div class="day-card">
+        <div class="day-header">
+            <i class="far fa-calendar-alt"></i>
+            Ngày 22/3/2025
+        </div>
+        <div class="matches-container">
             <div class="match-item">
                 <div class="match-info">
                     <div class="match-stage"><i class="fas fa-trophy"></i> Chung kết</div>
@@ -3135,11 +2902,11 @@
                 <div class="match-details">
                     <div class="match-time">
                         <i class="far fa-clock"></i>
-                        20:30 - 21:30
+                        20h30
                     </div>
                     <div class="match-venue">
                         <i class="fas fa-map-marker-alt"></i>
-                        Sân 5a
+                        Sân A
                     </div>
                 </div>
             </div>
@@ -3385,12 +3152,23 @@
         </div>
         <div class="copyright">
             <div class="container">
-                <p>© 2025 IS CHAMPIONS. Bản quyền thuộc về Trường Đào tạo Quốc tế.</p>
-                  <p>
-                    <a href="https://truongdat.glitch.me">Designed & Developed by truongdat</a>
-              </p>
+                <p>© 2025 IS CHAMPIONS. Bản quyền thuộc về Khoa Đào tạo Quốc tế.</p>
+                <p class="mt-2">Designed & Developed by <a href="https://truongdat.glitch.me/" target="_blank" class="developer-link">truongdat</a></p>
             </div>
         </div>
+        <style>
+            .developer-link {
+    color: var(--secondary);
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.developer-link:hover {
+    color: var(--accent);
+    text-decoration: underline;
+}
+        </style>
     </footer>
 
     <!-- Bootstrap JS -->
