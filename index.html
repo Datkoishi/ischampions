@@ -2998,37 +2998,47 @@
             once: true
         });
 
-       // Countdown Timer
+   // Countdown Timer
 function updateCountdown() {
-    // Đặt thời gian đích là 8:30 sáng ngày 12/3/2025 theo giờ Việt Nam (UTC+7)
-    const targetDate = new Date('March 12, 2025 08:30:00 GMT+0700').getTime();
-    const now = new Date().getTime();
-    const difference = targetDate - now;
+  // Create today's date
+  const now = new Date()
 
-    // Tính toán ngày, giờ, phút, giây
-    const days = Math.floor(difference / (1000 * 60 * 60 * 24));
-    const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-    const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
-    const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+  // Create target date (today at 20:30 Vietnam time)
+  const targetDate = new Date()
+  targetDate.setHours(20, 30, 0, 0) // Set to 20:30:00.000
 
-    // Hiển thị kết quả với số 0 đứng trước nếu cần
-    document.getElementById('days').innerHTML = days < 10 ? '0' + days : days;
-    document.getElementById('hours').innerHTML = hours < 10 ? '0' + hours : hours;
-    document.getElementById('minutes').innerHTML = minutes < 10 ? '0' + minutes : minutes;
-    document.getElementById('seconds').innerHTML = seconds < 10 ? '0' + seconds : seconds;
-    
-    // Nếu đã đến hoặc qua thời gian đích
-    if (difference < 0) {
-        document.getElementById('days').innerHTML = '00';
-        document.getElementById('hours').innerHTML = '00';
-        document.getElementById('minutes').innerHTML = '00';
-        document.getElementById('seconds').innerHTML = '00';
-    }
+  // If it's already past 20:30 today, the countdown should show zeros
+  const difference = targetDate - now
+
+  if (difference <= 0) {
+    // If we've passed the target time, show all zeros
+    document.getElementById("days").innerHTML = "00"
+    document.getElementById("hours").innerHTML = "00"
+    document.getElementById("minutes").innerHTML = "00"
+    document.getElementById("seconds").innerHTML = "00"
+    return
+  }
+
+  // Calculate time remaining
+  const days = Math.floor(difference / (1000 * 60 * 60 * 24))
+  const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60))
+  const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60))
+  const seconds = Math.floor((difference % (1000 * 60)) / 1000)
+
+  // Update the countdown display
+  document.getElementById("days").innerHTML = days < 10 ? "0" + days : days
+  document.getElementById("hours").innerHTML = hours < 10 ? "0" + hours : hours
+  document.getElementById("minutes").innerHTML = minutes < 10 ? "0" + minutes : minutes
+  document.getElementById("seconds").innerHTML = seconds < 10 ? "0" + seconds : seconds
 }
 
-// Cập nhật đồng hồ mỗi giây
-setInterval(updateCountdown, 1000);
-updateCountdown();
+// Update the countdown every second
+setInterval(updateCountdown, 1000)
+
+// Initial update
+updateCountdown()
+
+
 
         // Schedule Tabs
         const scheduleTabs = document.querySelectorAll('.schedule-tab');
