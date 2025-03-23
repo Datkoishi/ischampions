@@ -1037,6 +1037,93 @@
             }
         }
     </style>
+  <style>
+/* Responsive navbar fixes */
+@media (max-width: 576px) {
+  /* Make the navbar brand smaller on mobile */
+  .navbar-brand img {
+    height: 40px;
+  }
+  
+  .navbar-brand span {
+    font-size: 1.2rem;
+  }
+  
+  /* Make the nav links more compact */
+  .navbar-nav .nav-link {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+  
+  /* Adjust the navbar padding */
+  .navbar {
+    padding: 10px 0;
+  }
+  
+  /* Fix for dropdown menu */
+  .navbar-collapse {
+    max-height: 80vh;
+    overflow-y: auto;
+  }
+  
+  /* Make the toggle button smaller */
+  .navbar-toggler {
+    padding: 0.25rem 0.5rem;
+    font-size: 1rem;
+  }
+}
+
+/* Additional fixes for very small screens */
+@media (max-width: 360px) {
+  .navbar-brand img {
+    height: 35px;
+  }
+  
+  .navbar-brand span {
+    font-size: 1rem;
+  }
+}
+</style>
+  <style>
+/* Hero buttons responsive CSS for mobile devices */
+@media (max-width: 576px) {
+  /* Add proper spacing between hero buttons on mobile */
+  .hero .btn {
+    margin-right: 8px;
+    margin-bottom: 10px;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+  
+  /* Ensure buttons have enough space and don't wrap awkwardly */
+  .hero [data-aos-delay="300"] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  /* Remove the default margin that might cause issues */
+  .hero .btn.me-3 {
+    margin-right: 0 !important;
+  }
+}
+
+/* For very small screens, make buttons more prominent */
+@media (max-width: 360px) {
+  .hero [data-aos-delay="300"] {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .hero .btn {
+    width: 100%;
+    max-width: 200px;
+    text-align: center;
+    margin-right: 0;
+  }
+}
+</style>
 </head>
 <body>
     <!-- Top Bar -->
@@ -1110,7 +1197,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-center mb-4">
-                    <h3>Bế Mạc Sau</h3>
+                    <h3>Chương trình tiếp theo</h3>
                 </div>
                 <div class="col-12">
                     <div class="countdown-container">
@@ -4544,28 +4631,38 @@ document.addEventListener('DOMContentLoaded', function() {
             easing: 'ease-in-out',
             once: true
         });
+// Set the target date: April 19, 2025 at 20:00 Vietnam time (UTC+7)
+const targetDate = new Date('2025-04-19T20:00:00+07:00').getTime();
 
-   // Countdown Timer
-function updateCountdown() {
-    const targetDate = new Date('March 22, 2025 20:30:00 GMT+0700').getTime();
+// Update the countdown every second
+const countdownTimer = setInterval(function() {
+    // Get current date and time
     const now = new Date().getTime();
-    const difference = targetDate - now;
-
-    const days = Math.floor(difference / (1000 * 60 * 60 * 24));
-    const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-    const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
-    const seconds = Math.floor((difference % (1000 * 60)) / 1000);
-
-    document.getElementById('days').innerHTML = days < 10 ? '0' + days : days;
-    document.getElementById('hours').innerHTML = hours < 10 ? '0' + hours : hours;
-    document.getElementById('minutes').innerHTML = minutes < 10 ? '0' + minutes : minutes;
-    document.getElementById('seconds').innerHTML = seconds < 10 ? '0' + seconds : seconds;
-}
-
-setInterval(updateCountdown, 1000);
-updateCountdown();
-
-
+    
+    // Calculate the time remaining
+    const timeRemaining = targetDate - now;
+    
+    // Calculate days, hours, minutes, and seconds
+    const days = Math.floor(timeRemaining / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((timeRemaining % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((timeRemaining % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((timeRemaining % (1000 * 60)) / 1000);
+    
+    // Display the result
+    document.getElementById("days").textContent = days < 10 ? '0' + days : days;
+    document.getElementById("hours").textContent = hours < 10 ? '0' + hours : hours;
+    document.getElementById("minutes").textContent = minutes < 10 ? '0' + minutes : minutes;
+    document.getElementById("seconds").textContent = seconds < 10 ? '0' + seconds : seconds;
+    
+    // If the countdown is over, display a message
+    if (timeRemaining < 0) {
+        clearInterval(countdownTimer);
+        document.getElementById("days").textContent = "00";
+        document.getElementById("hours").textContent = "00";
+        document.getElementById("minutes").textContent = "00";
+        document.getElementById("seconds").textContent = "00";
+    }
+}, 1000);
         // Schedule Tabs
         const scheduleTabs = document.querySelectorAll('.schedule-tab');
         const scheduleContents = document.querySelectorAll('.schedule-content');
